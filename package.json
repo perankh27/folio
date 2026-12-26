@@ -1,0 +1,28 @@
+{
+  "name": "folio",
+  "private": true,
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "Folio — Fast, native offline Markdown reader",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "tauri": "tauri"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2.5.0",
+    "@tauri-apps/plugin-dialog": "^2.2.0",
+    "@tauri-apps/plugin-opener": "^2.2.0",
+    "highlight.js": "^11.11.1",
+    "katex": "^0.16.21",
+    "mermaid": "^11.6.0"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.5.0",
+    "@types/katex": "^0.16.7",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}
